@@ -50,6 +50,7 @@ Connect an assistant to contacts, companies, deals and pipelines.
 - [Dynamics 365 Sales MCP Server](https://learn.microsoft.com/en-us/connectors/d365salesmcpserver) 🏢 ☁️ — Microsoft Learn reference for the Dynamics 365 Sales MCP server, which lets users interact with Dynamics 365 Sales MCP tools.
 - [HubSpot MCP server](https://developers.hubspot.com/ai-tools/mcp) 🏢 ☁️ ⭐ — HubSpot's MCP server for connecting AI tools to CRM data; the page lists tools such as search_crm_objects, get_crm_objects and manage_crm_objects.
 - [Pipedrive MCP](https://www.pipedrive.com/en/features/mcp-server) 🏢 ☁️ — Pipedrive's native MCP server that gives an AI assistant access to live CRM data, for use with Claude, ChatGPT and other MCP-compatible tools.
+- [Revenue Scout MCP server](https://revenuescout.ai/product/agents) 🏢 ☁️ — Hosted MCP server for reviewing saved sales prospects and opening the public conversations behind them.
 - [Salesforce Hosted MCP Servers](https://github.com/forcedotcom/mcp-hosted) 🏢 🟢 ☁️ — Salesforce-hosted MCP servers that let AI assistants such as Claude and ChatGPT connect to Salesforce logic and assets with authentication and governance.
 - [Zoho CRM MCP servers](https://www.zoho.com/crm/developer/docs/mcp/overview.html) 🏢 ☁️ — Zoho's MCP servers that provide CRM operations as tools for an AI agent, including a system-provided server with the full CRM tool set.
 - [Zoho MCP](https://www.zoho.com/mcp/) 🏢 ☁️ — Zoho's product for connecting LLMs such as GPT or Claude to Zoho's APIs, data models and actions.
