@@ -207,6 +207,7 @@ Risks and controls before you connect business data to an assistant.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — The largest general list of MCP servers, across all categories.
 - [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) — Another curated list of MCP servers.
 - [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) — Curated MCP servers grouped by category.
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) — Open-source MCP servers grouped by what they give an AI client access to, including productivity, payments and analytics.
 - [launchapp-dev/awesome-ai-coding-tools](https://github.com/launchapp-dev/awesome-ai-coding-tools) — AI tools for developers, including coding-focused MCP servers.
 
 ---
