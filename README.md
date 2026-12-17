@@ -80,6 +80,7 @@ Tickets, conversations and customer support data.
 - [Gorgias MCP](https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546) 🏢 ☁️ — Gorgias' MCP lets an AI assistant such as Claude or ChatGPT read and analyze tickets and manage a helpdesk through conversation.
 - [Help Scout MCP](https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports) 🏢 ☁️ — Help Scout's read-only connector for searching conversations and pulling customer, mailbox and Docs data from Claude, ChatGPT, Cursor and other tools; available on Standard, Plus and Pro plans.
 - [Intercom MCP](https://developers.intercom.com/docs/guides/mcp) 🏢 ☁️ — Remote MCP server hosted by Intercom for US and EU hosted workspaces; AU hosted workspaces are not yet supported.
+- [osTicket MCP (NKS Hub)](https://github.com/nks-hub/nks-osticket-mcp) 🟢 🏠 — Community MCP server for osTicket that lets an AI assistant list, search, create, update and reply to tickets, including subtickets and attachments, through the companion NKS osTicket API plugin; no osTicket-published server was found.
 - [Zendesk MCP Server (reminia)](https://github.com/reminia/zendesk-mcp-server) 🟢 🏠 — Community MCP server for Zendesk; no vendor-published general-purpose server was verified.
 
 ## Project & Work Management
