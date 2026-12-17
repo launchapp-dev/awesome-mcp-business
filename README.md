@@ -80,6 +80,7 @@ Tickets, conversations and customer support data.
 - [Gorgias MCP](https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546) 🏢 ☁️ — Gorgias' MCP lets an AI assistant such as Claude or ChatGPT read and analyze tickets and manage a helpdesk through conversation.
 - [Help Scout MCP](https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports) 🏢 ☁️ — Help Scout's read-only connector for searching conversations and pulling customer, mailbox and Docs data from Claude, ChatGPT, Cursor and other tools; available on Standard, Plus and Pro plans.
 - [Intercom MCP](https://developers.intercom.com/docs/guides/mcp) 🏢 ☁️ — Remote MCP server hosted by Intercom for US and EU hosted workspaces; AU hosted workspaces are not yet supported.
+- [Klarr MCP server](https://www.klarr.net/mcp) 🏢 ☁️ — Klarr's hosted remote MCP server lets independent restaurant owners connect an AI assistant such as Claude or ChatGPT to their Klarr account to read bookings, requests, orders, the menu, Google reviews and client messages, and to act (bookings, group quotes, replies) only after the owner's OK, signing in with OAuth 2.1 and their own Klarr account.
 - [Zendesk MCP Server (reminia)](https://github.com/reminia/zendesk-mcp-server) 🟢 🏠 — Community MCP server for Zendesk; no vendor-published general-purpose server was verified.
 
 ## Project & Work Management
