@@ -80,6 +80,7 @@ Tickets, conversations and customer support data.
 - [Gorgias MCP](https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-gorgias-6310546) 🏢 ☁️ — Gorgias' MCP lets an AI assistant such as Claude or ChatGPT read and analyze tickets and manage a helpdesk through conversation.
 - [Help Scout MCP](https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports) 🏢 ☁️ — Help Scout's read-only connector for searching conversations and pulling customer, mailbox and Docs data from Claude, ChatGPT, Cursor and other tools; available on Standard, Plus and Pro plans.
 - [Intercom MCP](https://developers.intercom.com/docs/guides/mcp) 🏢 ☁️ — Remote MCP server hosted by Intercom for US and EU hosted workspaces; AU hosted workspaces are not yet supported.
+- [Peeve MCP server](https://docs.peeve.ai/mcp/overview) 🏢 ☁️ — Peeve's hosted MCP server lets an AI assistant work in Peeve, an AI customer support agent, as the signed-in user: answer and resolve hand-offs, look up customer history, work leads and manage the workspace; OAuth sign-in with a Peeve account.
 - [Zendesk MCP Server (reminia)](https://github.com/reminia/zendesk-mcp-server) 🟢 🏠 — Community MCP server for Zendesk; no vendor-published general-purpose server was verified.
 
 ## Project & Work Management
