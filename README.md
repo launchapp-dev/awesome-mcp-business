@@ -170,7 +170,7 @@ Structured data, bases, warehouses and sheets. Google Sheets access is part of t
 - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) 🏢 🟢 🏠 — MongoDB's server for connecting AI tools to MongoDB databases and Atlas clusters.
 - [Snowflake-managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) 🏢 ☁️ — Snowflake-hosted MCP server that can serve Cortex Analyst, Cortex Search and Cortex Agents as tools, plus custom tools and SQL execution.
 - [Supabase MCP](https://github.com/supabase/mcp) 🏢 🟢 — Supabase's server for connecting AI assistants to Supabase projects; the README recommends reading its security best practices first.
-- [Tenderline.uk MCP server](https://tenderline.uk/ai-assistant) 🏢 ☁️ — Read-only hosted MCP server for UK public procurement intelligence (Find a Tender and Contracts Finder OCDS records): search live tenders, inspect notices, profile contracting authorities and winning suppliers, and review lot-level competition over Streamable HTTP with OAuth 2.1.
+- [Tenderline.uk MCP server](https://tenderline.uk/ai-assistant) 🏢 ☁️ — Read-only hosted MCP server for UK public procurement intelligence (Find a Tender and Contracts Finder OCDS records): search live tenders, inspect notices, profile contracting authorities and winning suppliers, and review lot-level competition over Streamable HTTP with OAuth 2.1; requires a Tenderline.uk account (Open allows 25 requests/day with 5 rows per list; Pro provides 3,000 requests/day and full lists).
 
 ## Automation & Catalogs
 
