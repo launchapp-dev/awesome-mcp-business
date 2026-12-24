@@ -177,6 +177,7 @@ Structured data, bases, warehouses and sheets. Google Sheets access is part of t
 
 Connectors that reach many apps, and catalogs of vendor-published servers.
 
+- [CorpusIQ](https://www.corpusiq.io/developers) 🏢 ☁️ — Hosted MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers, with a 30-day free trial and paid plans from $29.95 a month.
 - [Microsoft MCP catalog](https://github.com/microsoft/mcp) 🏢 🟢 — Catalog of official Microsoft MCP server implementations.
 - [Zapier MCP](https://github.com/zapier/mcp) 🏢 🟢 ☁️ — Plugin distribution for the hosted Zapier MCP server, to connect an AI client to many apps.
 
