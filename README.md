@@ -160,6 +160,7 @@ People data, payroll and applicant tracking.
 - [Deel MCP server](https://developer.deel.com/mcp) 🏢 ☁️ — Deel's MCP server exposes Deel platform operations as tools that AI agents and assistants can invoke for the authenticated user.
 - [Greenhouse MCP](https://support.greenhouse.io/hc/en-us/articles/53944054829083-Greenhouse-MCP-security-FAQ) 🏢 ☁️ — Greenhouse's FAQ with technical and security information about its MCP server, including how AI tools authenticate.
 - [Gusto MCP server](https://docs.gusto.com/app-integrations/docs/mcp) 🏢 ☁️ — Gusto's official MCP server for connecting your own Gusto account; the docs advise using it in an isolated client session without other MCP servers.
+- [Health Vietnam MCP server](https://github.com/healthvietnam/healthvietnam.com) 🏢 ☁️ — Official hosted read-only Remote MCP server for searching Vietnam healthcare jobs and verified medical facilities, computing statutory Law 2026 salary, PIT and BHXH benefits, and running clinical reference tools without credentials.
 - [Workable MCP server](https://workable.readme.io/reference/workable-mcp-server) 🏢 ☁️ — Workable's MCP server reference, including its OAuth discovery endpoints at mcp.workable.com.
 
 ## Databases & Spreadsheets
@@ -171,11 +172,13 @@ Structured data, bases, warehouses and sheets. Google Sheets access is part of t
 - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) 🏢 🟢 🏠 — MongoDB's server for connecting AI tools to MongoDB databases and Atlas clusters.
 - [Snowflake-managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) 🏢 ☁️ — Snowflake-hosted MCP server that can serve Cortex Analyst, Cortex Search and Cortex Agents as tools, plus custom tools and SQL execution.
 - [Supabase MCP](https://github.com/supabase/mcp) 🏢 🟢 — Supabase's server for connecting AI assistants to Supabase projects; the README recommends reading its security best practices first.
+- [Tenderline.uk MCP server](https://tenderline.uk/ai-assistant) 🏢 ☁️ — Read-only hosted MCP server for UK public procurement intelligence (Find a Tender and Contracts Finder OCDS records): search live tenders, inspect notices, profile contracting authorities and winning suppliers, and review lot-level competition over Streamable HTTP with OAuth 2.1; requires a Tenderline.uk account (Open allows 25 requests/day with 5 rows per list; Pro provides 3,000 requests/day and full lists).
 
 ## Automation & Catalogs
 
 Connectors that reach many apps, and catalogs of vendor-published servers.
 
+- [CorpusIQ](https://www.corpusiq.io/developers) 🏢 ☁️ — Hosted MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers, with a 30-day free trial and paid plans from $29.95 a month.
 - [Microsoft MCP catalog](https://github.com/microsoft/mcp) 🏢 🟢 — Catalog of official Microsoft MCP server implementations.
 - [Zapier MCP](https://github.com/zapier/mcp) 🏢 🟢 ☁️ — Plugin distribution for the hosted Zapier MCP server, to connect an AI client to many apps.
 
