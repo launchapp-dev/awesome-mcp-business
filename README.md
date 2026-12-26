@@ -76,6 +76,7 @@ Bookkeeping, payments, spend management and invoicing.
 
 Tickets, conversations and customer support data.
 
+- [Communicate MCP server](https://developer.communicate.so/docs/mcp) 🏢 ☁️ — Communicate's authenticated Streamable HTTP MCP server for listing and managing workspaces, AI support agents and their knowledge sources from MCP clients, with scoped management credentials.
 - [Dynamics 365 Customer Service MCP Server](https://learn.microsoft.com/en-us/connectors/d365customerservicemcpserver/) 🏢 ☁️ — Microsoft Learn reference for the Dynamics 365 customer service MCP server and its tools.
 - [Freshdesk MCP (effytech)](https://github.com/effytech/freshdesk_mcp) 🟢 🏠 — Community server for Freshdesk that lets AI models work with Freshdesk modules and perform support operations; no Freshworks-published server was found.
 - [Front MCP server](https://help.front.com/en/articles/4883136) 🏢 ☁️ — Front's MCP server lets external AI tools such as Claude and ChatGPT connect to Front, respecting each user's permissions in Front.
