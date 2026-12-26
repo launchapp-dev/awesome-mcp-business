@@ -48,6 +48,7 @@ Connect an assistant to contacts, companies, deals and pipelines.
 
 - [Attio](https://docs.attio.com/mcp/overview) 🏢 ☁️ — Hosted MCP server that gives AI tools access to an Attio workspace; sign-in is through your Attio account with OAuth, with no API keys.
 - [Dynamics 365 Sales MCP Server](https://learn.microsoft.com/en-us/connectors/d365salesmcpserver) 🏢 ☁️ — Microsoft Learn reference for the Dynamics 365 Sales MCP server, which lets users interact with Dynamics 365 Sales MCP tools.
+- [FirstSales MCP server](https://developer.firstsales.io/agents/mcp-server) 🏢 ☁️ — FirstSales' hosted read-only MCP server for inspecting cold email campaigns, leads and account data from MCP clients, with OAuth sign-in.
 - [HubSpot MCP server](https://developers.hubspot.com/ai-tools/mcp) 🏢 ☁️ ⭐ — HubSpot's MCP server for connecting AI tools to CRM data; the page lists tools such as search_crm_objects, get_crm_objects and manage_crm_objects.
 - [LinkedCamp MCP server](https://docs.linkedcamp.com/mcp/overview) 🏢 ☁️ — Hosted remote MCP server that lets AI assistants such as Claude, ChatGPT and Cursor run LinkedIn and email outreach: build campaigns and sequences, manage leads, triage the unified inbox and pull reports; requires a LinkedCamp Pro or Agency plan.
 - [Pipedrive MCP](https://www.pipedrive.com/en/features/mcp-server) 🏢 ☁️ — Pipedrive's native MCP server that gives an AI assistant access to live CRM data, for use with Claude, ChatGPT and other MCP-compatible tools.
