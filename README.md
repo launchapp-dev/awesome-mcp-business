@@ -46,6 +46,7 @@ Badges describe what the linked page or repository states. Availability, plans a
 
 Connect an assistant to contacts, companies, deals and pipelines.
 
+- [Airscale MCP server](https://docs.airscale.io/mcp/airscale-mcp-server) 🏢 ☁️ — Hosted remote MCP server for B2B lead generation and waterfall email and phone enrichment across 30+ data providers, with AI research agents and CRM and outreach integrations; 14-day free trial, then paid plans from USD 49 a month.
 - [Attio](https://docs.attio.com/mcp/overview) 🏢 ☁️ — Hosted MCP server that gives AI tools access to an Attio workspace; sign-in is through your Attio account with OAuth, with no API keys.
 - [Dynamics 365 Sales MCP Server](https://learn.microsoft.com/en-us/connectors/d365salesmcpserver) 🏢 ☁️ — Microsoft Learn reference for the Dynamics 365 Sales MCP server, which lets users interact with Dynamics 365 Sales MCP tools.
 - [HubSpot MCP server](https://developers.hubspot.com/ai-tools/mcp) 🏢 ☁️ ⭐ — HubSpot's MCP server for connecting AI tools to CRM data; the page lists tools such as search_crm_objects, get_crm_objects and manage_crm_objects.
