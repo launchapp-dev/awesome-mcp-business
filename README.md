@@ -168,6 +168,7 @@ People data, payroll and applicant tracking.
 - [Greenhouse MCP](https://support.greenhouse.io/hc/en-us/articles/53944054829083-Greenhouse-MCP-security-FAQ) 🏢 ☁️ — Greenhouse's FAQ with technical and security information about its MCP server, including how AI tools authenticate.
 - [Gusto MCP server](https://docs.gusto.com/app-integrations/docs/mcp) 🏢 ☁️ — Gusto's official MCP server for connecting your own Gusto account; the docs advise using it in an isolated client session without other MCP servers.
 - [Health Vietnam MCP server](https://github.com/healthvietnam/healthvietnam.com) 🏢 ☁️ — Official hosted read-only Remote MCP server for searching Vietnam healthcare jobs and verified medical facilities, computing statutory Law 2026 salary, PIT and BHXH benefits, and running clinical reference tools without credentials.
+- [Jobs API](https://thejobsapi.com/docs/mcp) MCP server 🏢 ☁️ - Search openings by title and location, retrieve posting details and compare job counts with an account key, or try the free US sample.
 - [Workable MCP server](https://workable.readme.io/reference/workable-mcp-server) 🏢 ☁️ — Workable's MCP server reference, including its OAuth discovery endpoints at mcp.workable.com.
 
 ## Databases & Spreadsheets
