@@ -1,5 +1,6 @@
 # Entry source checks
 
+- Coherta MCP server - https://github.com/Coherta/cursor, HTTP 200 on 2027-01-01. Checked the setup guide for OAuth, account requirements and campaign reporting. The hosted endpoint https://mcp.coherta.com/mcp returned HTTP 200 on initialize and tools/list. Last repository push 2026-12-15T22:55:30Z.
 - FairValid MCP server - https://fairvalid.com/help/mcp, HTTP 200 on 2026-12-15. Checked documented hosted Streamable HTTP endpoint https://mcp.fairvalid.com/mcp, OAuth or API-key authentication, supplied-email verification and job-results workflow; account and limited shared free credits required. Pricing: https://fairvalid.com/pricing (HTTP 200).
 - B2B Influencers MCP server - https://b2binfluencer.marketing/for-agents/, HTTP 200 on 2026-12-21. Checked the hosted endpoint https://b2binfluencer.marketing/mcp without credentials. Listed 15 tools and used search_publications to find software engineering podcasts with past sponsors.
 - Maestro B2B Ad Library MCP server - https://maestrogtm.com/b2b-ad-library/connect/, HTTP 200 on 2026-12-21. Checked the setup guide and tested https://library.maestrogtm.com/mcp over Streamable HTTP without credentials. Listed 36 tools and retrieved an ad with search_ads for "invoice". Saving to boards requires a personal key. Submitted by the Maestro team.
