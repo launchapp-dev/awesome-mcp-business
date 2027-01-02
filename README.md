@@ -180,6 +180,7 @@ Structured data, bases, warehouses and sheets. Google Sheets access is part of t
 
 - [Airtable MCP server](https://support.airtable.com/articles/9897799762) 🏢 ☁️ — Airtable's MCP server for reading and updating records you have permission to access, from Claude, ChatGPT and other MCP-compatible tools.
 - [Altworthy MCP server](https://altworthy.com/agents) 🏢 ☁️ — Query the Altworthy software catalog to compare up to four vendors’ products by ownership, price and license, with dated sources.
+- [Gangway AIS MCP connector](https://gangwayais.com/docs/mcp/) 🏢 ☁️ — Read-only hosted server for asking where a vessel is, when she called at a port and how long vessels are waiting at anchor there; requires a key from a paid Data API plan, which is set up with each client.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) 🏢 🟢 — Google's open-source MCP server for databases, with prebuilt tools and a framework for custom ones.
 - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) 🏢 🟢 🏠 — MongoDB's server for connecting AI tools to MongoDB databases and Atlas clusters.
 - [Snowflake-managed MCP server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) 🏢 ☁️ — Snowflake-hosted MCP server that can serve Cortex Analyst, Cortex Search and Cortex Agents as tools, plus custom tools and SQL execution.
